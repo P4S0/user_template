@@ -31,3 +31,9 @@ credentials/
 .vscode/
 *.swp
 
+
+# Python / coverage
+__pycache__/
+.coverage
+coverage.xml
+.venv/
